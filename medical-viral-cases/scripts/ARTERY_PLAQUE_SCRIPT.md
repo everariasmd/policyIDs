@@ -146,7 +146,7 @@ And check your blood pressure at home, sitting quietly with your arm supported a
 [STRATEGY 5 — STOP SMOKING]
 "Number five: stop smoking.
 Smoking damages the artery lining, makes blood stickier, and is linked to the most fragile, rupture-prone plaque.
-Nicotine replacement and other tools from your doctor can more than double your chances of quitting."
+Nicotine replacement, prescription medicines and support programs can significantly boost your chances of quitting — ask your doctor."
 
 [CLOSE + OPEN LOOP]
 "Plaque isn't a life sentence. Stop it growing, shrink it, strengthen it.
